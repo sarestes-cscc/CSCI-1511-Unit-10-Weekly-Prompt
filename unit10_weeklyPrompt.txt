@@ -4,3 +4,18 @@ benefits of starring repositories and projects on Github.
 
 
 Answer:
+Starring repos on GitHub is beneficial for both you personally and 
+for the creator of the repo. In terms of personal benefits, starring 
+GitHubs is a great way to track different projects to use for inspiration, 
+to collaborate on, or to use within the creator's copyrights in your own project. 
+GitHub also lets you organize starred repos, putting them in groups to help keep 
+them clustered based on what you wanted to save them for. It's a wonderful 
+resource to have access to, at no cost, and it's a great way to connect with 
+the developer community. 
+
+Secondly, starring GitHubs is equally beneficial to the creator of a repo. Let’s say 
+you are the creator, and you post your repo to GitHub requesting help from 
+other developers. The more stars your repo gets, the more visible it will be 
+for others to find and collaborate on. It is also a great way to show your work 
+off and building creditability in the community - potentially leading to job 
+opportunities.
