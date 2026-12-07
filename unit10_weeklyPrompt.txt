@@ -1,0 +1,6 @@
+Question:
+Using the textbook and internet as resources, discuss the 
+benefits of starring repositories and projects on Github.
+
+
+Answer:
